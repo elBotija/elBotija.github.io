@@ -96,4 +96,4 @@ Si estás haciendo un script rápido de un solo archivo, `venv` es tu mejor amig
 
 Pero si estás armando un proyecto serio que vas a mantener en el tiempo o compartir con otros, **Poetry** te da una estructura profesional y te ahorra muchísimos dolores de cabeza a futuro.
 
-En el próximo post vamos a ponernos el sombrero de IA para integrar la API de OpenAI en tus scripts con menos de 10 líneas de código.
+En el próximo post vamos a ponernos el sombrero de IA para [integrar la API de OpenAI en tus scripts con menos de 10 líneas de código](/integrando-openai-api-python/).

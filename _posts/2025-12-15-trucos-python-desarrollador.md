@@ -130,4 +130,4 @@ for nombre, edad in zip(nombres, edades):
 
 Estos trucos son solo la punta del iceberg, pero incorporarlos a tu día a día va a hacer que tu código se sienta mucho más profesional.
 
-En el próximo post vamos a hablar de IA Generativa y por qué debería importarte. ¡Nos vemos!
+En el próximo post vamos a hablar de [qué es la IA Generativa y por qué debería importarte](/que-es-ia-generativa/). ¡Nos vemos!

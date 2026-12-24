@@ -89,4 +89,4 @@ El Prompt Engineering no es magia, es saber comunicarse con precisión. Cuanto m
 
 Acordate: La IA es una herramienta multiplicadora. Si le das basura, te devuelve basura multiplicada. Si le das claridad, te devuelve productividad pura.
 
-En el próximo post, vamos a poner esto en práctica y vamos a desplegar **tu primera función Lambda con Python**. ¡Prepará la terminal!
+En el próximo post, vamos a poner esto en práctica y vamos a desplegar [**tu primera función Lambda con Python**](/tu-primera-lambda-python/). ¡Prepará la terminal!

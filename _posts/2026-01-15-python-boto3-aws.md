@@ -90,4 +90,4 @@ El método `upload_file` se encarga de todo: abre el archivo, lo transmite en pa
 
 Automatizar tareas con Boto3 es un viaje de ida. Es cuestion de empezar para notar el tiempo que podemos ahorrar en tareas repetitivas.
 
-En el próximo artículo vamos a hablar de **Asistentes de Código y Seguridad**, para que puedas escribir todo este código más rápido pero sin regalar tus credenciales en el proceso. ¡Hasta la próxima!
+En el próximo artículo vamos a hablar de [**Asistentes de Código y Seguridad**](/ia-asistentes-codigo-seguridad/), para que puedas escribir todo este código más rápido pero sin regalar tus credenciales en el proceso. ¡Hasta la próxima!

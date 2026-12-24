@@ -121,4 +121,4 @@ Tené en cuenta que muchos de estos servicios usan tus interacciones para re-ent
 
 La IA Generativa no viene a reemplazarte, viene a sacarte de encima las tareas repetitivas para que puedas dedicarte a resolver problemas complejos de arquitectura y lógica de negocio. Es una herramienta para ganar nivel de abstracción y velocidad.
 
-En el próximo post volvemos a la nube para hablar de **AWS S3** y cómo usarlo para mucho más que guardar archivos. ¡Hasta la próxima!
+En el próximo post volvemos a la nube para hablar de [**AWS S3** y cómo usarlo para mucho más que guardar archivos](/aws-s3-hosting-estatico-ciclo-vida/). ¡Hasta la próxima!

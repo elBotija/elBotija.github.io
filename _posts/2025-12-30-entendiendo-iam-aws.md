@@ -73,4 +73,4 @@ Un Rol es como un sombrero o un disfraz que te ponés por un rato.
 
 IAM es la base de todo. Si entendés estos 4 pilares, ya tenés el 80% de la batalla ganada. No le tengas miedo, pero tenéle respeto. Empezá siempre dando el **mínimo privilegio necesario** (Least Privilege) y andá abriendo el grifo de a poco.
 
-En el próximo post vamos a volver a Python para ver cómo automatizar esas tareas aburridas que te sacan tiempo. ¡Hasta la próxima!
+En el próximo post vamos a volver a Python para ver cómo [automatizar esas tareas aburridas que te sacan tiempo](/automatizando-tareas-python/). ¡Hasta la próxima!

@@ -101,6 +101,6 @@ Esto es solo el comienzo. Lo potente de Lambda es que puede reaccionar a casi cu
 *   **Orquestación (Step Functions):** ¿Y si necesitás encadenar varias funciones? Por ejemplo: una valida el pago, otra genera la factura y otra manda el mail. Con Step Functions podés coordinar todo ese flujo visualmente y manejar reintentos si algo falla.
 *   **Reaccionar a Archivos (S3):** Cuando un archivo se sube a S3, una Lambda se despierte automáticamente, la redimensione, le ponga marca de agua y la guarde en otro bucket.
 
-Las posibilidades son infinitas. En el próximo artículo vamos a ver cómo manejar los gastos y monitorear consumos en una cuenta de AWS.
+Las posibilidades son infinitas. En el próximo artículo vamos a ver [cómo ahorrar dinero y monitorear consumos en tu factura de AWS](/ahorrar-dinero-factura-aws/).
 
 ¡A seguir codeando!

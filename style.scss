@@ -212,7 +212,12 @@ img {
   font-family: $helveticaNeue;
   font-weight: 300;
   font-size: 28px;
+  line-height: 1.7;
   letter-spacing: 1px;
+
+  a {
+    color: inherit;
+  }
 }
 
 .site-description {
@@ -260,6 +265,14 @@ nav {
 .posts>.post {
   padding-bottom: 2em;
   border-bottom: 1px solid $lightGray;
+
+  h2 {
+    font-size: 30px;
+
+    a {
+      color: inherit;
+    }
+  }
 }
 
 .posts>.post:last-child {
@@ -284,6 +297,93 @@ nav {
   .read-more {
     text-transform: uppercase;
     font-size: 15px;
+  }
+
+  .post-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -5px 0 20px;
+  }
+
+  .post-tag {
+    font-size: 13px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: $lightGray;
+    color: $gray;
+    border: 1px solid var(--border-color);
+  }
+
+  .related-posts {
+    margin-top: 2em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--border-color);
+
+    h2 {
+      font-size: 20px;
+      margin-top: 0;
+    }
+
+    ul {
+      margin: 10px 0 0;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+  }
+
+  .post-nav {
+    float: none;
+    min-width: 0;
+    margin-top: 2em;
+    padding-top: 1.5em;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    @include mobile {
+      flex-direction: column;
+    }
+
+    a {
+      margin-left: 0;
+      text-align: left;
+      font-weight: 400;
+      letter-spacing: 0;
+      color: $blue;
+      display: block;
+    }
+  }
+
+  .post-nav-prev,
+  .post-nav-next {
+    flex: 1;
+  }
+
+  .post-nav-next {
+    text-align: right;
+
+    a {
+      text-align: right;
+    }
+
+    @include mobile {
+      text-align: left;
+
+      a {
+        text-align: left;
+      }
+    }
+  }
+
+  .post-nav-label {
+    display: block;
+    font-size: 13px;
+    color: $gray;
+    margin-bottom: 4px;
   }
 }
 

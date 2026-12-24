@@ -101,4 +101,4 @@ Este comando te guiará para loguearte vía navegador y autorizar a tu terminal.
 3.  Evitá usar las credenciales del usuario `root` o administradores generales.
 4.  Acostumbrate a cambiar de contexto con `export AWS_PROFILE`.
 
-¡Con esto ya estás listo para empezar a construir en la nube desde tu máquina! En el próximo post vamos a ver algunos trucos de Python que te van a facilitar la vida.
+¡Con esto ya estás listo para empezar a construir en la nube desde tu máquina! En el próximo post vamos a ver algunos [trucos de Python](/trucos-python-desarrollador/) que te van a facilitar la vida.

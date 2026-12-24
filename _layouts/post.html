@@ -5,6 +5,14 @@ layout: default
 <article class="post">
   <h1>{{ page.title }}</h1>
 
+  {% if page.tags.size > 0 %}
+  <div class="post-tags">
+    {% for tag in page.tags %}
+    <span class="post-tag">{{ tag }}</span>
+    {% endfor %}
+  </div>
+  {% endif %}
+
   <div class="entry">
     {{ content }}
   </div>
@@ -13,6 +21,52 @@ layout: default
     Escrito el {{ page.date | date: "%d-%m-%Y" }}
   </div>
 
+  {% if page.tags.size > 0 %}
+    {% assign related_count = 0 %}
+    {% capture related_items %}
+      {% for post in site.posts %}
+        {% if post.url != page.url and related_count < 3 %}
+          {% assign shared = false %}
+          {% for tag in post.tags %}
+            {% if page.tags contains tag %}
+              {% assign shared = true %}
+              {% break %}
+            {% endif %}
+          {% endfor %}
+          {% if shared %}
+            <li><a href="{{ site.baseurl }}{{ post.url }}">{{ post.title }}</a></li>
+            {% assign related_count = related_count | plus: 1 %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endcapture %}
+    {% if related_count > 0 %}
+    <section class="related-posts">
+      <h2>Artículos relacionados</h2>
+      <ul>
+        {{ related_items }}
+      </ul>
+    </section>
+    {% endif %}
+  {% endif %}
+
+  {% if page.previous.url or page.next.url %}
+  <nav class="post-nav" aria-label="Navegación entre artículos">
+    <div class="post-nav-prev">
+      {% if page.previous.url %}
+      <span class="post-nav-label">← Artículo anterior</span>
+      <a href="{{ site.baseurl }}{{ page.previous.url }}">{{ page.previous.title }}</a>
+      {% endif %}
+    </div>
+    <div class="post-nav-next">
+      {% if page.next.url %}
+      <span class="post-nav-label">Artículo siguiente →</span>
+      <a href="{{ site.baseurl }}{{ page.next.url }}">{{ page.next.title }}</a>
+      {% endif %}
+    </div>
+  </nav>
+  {% endif %}
+
   {% include disqus.html %}
 </article>
 <script>
@@ -20,7 +74,8 @@ layout: default
 
   for (var i = 0, linksLength = links.length; i < linksLength; i++) {
     if (links[i].hostname != window.location.hostname) {
-        links[i].target = '_blank';
-    } 
+      links[i].target = '_blank';
+      links[i].rel = 'noopener noreferrer';
+    }
   }
 </script>

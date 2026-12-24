@@ -116,4 +116,4 @@ Como ves, en Bash aprovechamos la expansión de comodines (`*.jpg`) que hace la 
 
 Automatizar no se trata solo de ahorrar segundos, se trata de liberar tu carga mental. Esos pequeños scripts son los que te hacen sentir que la computadora trabaja para vos y no al revés.
 
-En el próximo artículo vamos a meternos en el mundo del **Prompt Engineering**, para aprender a pedirle cosas a la IA y que te devuelva código de calidad a la primera.
+En el próximo artículo vamos a meternos en el mundo del [**Prompt Engineering** para desarrolladores](/prompt-engineering-developers/), para aprender a pedirle cosas a la IA y que te devuelva código de calidad a la primera.

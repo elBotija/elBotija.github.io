@@ -6,13 +6,11 @@
 
   {% include meta.html %}
 
-  <!--[if lt IE 9]>
-      <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
-
   <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
   <!-- meta tags managed by jekyll-seo-tag -->
   {% seo %}
+  {% feed_meta %}
+  {% include analytics.html %}
   <script>
     (function () {
       const theme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
@@ -30,13 +28,17 @@
         <a href="{{ site.baseurl }}/" class="site-avatar" aria-hidden="true" tabindex="-1"><img src="{{ site.avatar }}" alt="{{ site.name }}" /></a>
 
         <div class="site-info">
+          {% if page.url == "/" %}
           <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
+          {% else %}
+          <p class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></p>
+          {% endif %}
           <p class="site-description">{{ site.description }}</p>
         </div>
 
         <nav>
           <a href="{{ site.baseurl }}/">Blog</a>
-          <a href="{{ site.baseurl }}/about">About</a>
+          <a href="{{ site.baseurl }}/about/">About</a>
           <button id="theme-toggle" aria-label="Toggle Dark Mode"
             style="background:none; border:none; cursor:pointer; font-size:18px; margin-left:20px; padding:0;">🌙</button>
         </nav>
@@ -56,7 +58,6 @@
     </div>
   </div>
 
-  {% include analytics.html %}
   <script>
     const toggleBtn = document.getElementById('theme-toggle');
     if (document.documentElement.getAttribute('data-theme') === 'dark') {

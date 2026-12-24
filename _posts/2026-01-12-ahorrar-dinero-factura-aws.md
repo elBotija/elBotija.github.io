@@ -47,4 +47,4 @@ Es muy común crear recursos para probar algo y olvidarse de borrarlos. Los culp
 
 No necesitás ser un experto en FinOps para cuidar tu bolsillo. Con un presupuesto básico y una revisión mensual de recursos zombies, podés experimentar en la nube sin miedo.
 
-En el próximo artículo vamos a ver cómo interactuar con AWS usando Python y la librería `boto3`. ¡Hasta la próxima!
+En el próximo artículo vamos a ver [cómo interactuar con AWS usando Python y la librería `boto3`](/python-boto3-aws/). ¡Hasta la próxima!

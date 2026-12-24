@@ -85,4 +85,4 @@ Antes de que salgas a conectar todo con GPT-4, una advertencia necesaria. El uso
 
 Integrar IA en tus aplicaciones no tiene por qué ser complejo. Con unas pocas líneas de Python, podés empezar a aprovechar la potencia de los LLMs para resumir textos, clasificar información o generar contenido.
 
-En el próximo artículo vamos a cambiar de tema y nos vamos a meter con la seguridad en la nube: **AWS IAM**, para entender usuarios y permisos sin morir en el intento.
+En el próximo artículo vamos a cambiar de tema y nos vamos a meter con la seguridad en la nube: [**AWS IAM**, para entender usuarios y permisos sin morir en el intento](/entendiendo-iam-aws/).

@@ -74,4 +74,4 @@ Y olvidate. S3 va a pasar la escoba por vos todos los días, manteniendo tu buck
 
 S3 no es solo un lugar para guardar cosas; es un servicio inteligente que puede actuar como servidor web y como administrador de almacenamiento automatizado. Usar estas características no solo te ahorra tiempo de operación, sino que también cuida el bolsillo de tu proyecto.
 
-En el próximo artículo vamos a volver a Python para hablar de algo que suele dar dolores de cabeza: el manejo de entornos virtuales con `venv` y `poetry`. ¡Hasta la próxima!
+En el próximo artículo vamos a volver a Python para hablar de algo que suele dar dolores de cabeza: el [manejo de entornos virtuales con `venv` y `poetry`](/python-entornos-virtuales-venv-poetry/). ¡Hasta la próxima!
